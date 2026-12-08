@@ -174,7 +174,7 @@ function decrement() {
 "./images7/22 where are the others 12 last.png",                  //46
 "./images7/skip.png",                                             //47
 "./images7/skip2.png",                                            //48
-"./images7/Blue Thatch.bmp",                                      //49
+"./images7/big others.png",                                      //49
 "./images7/Black Thatch.bmp",                                     //50
 "./images7/I0217.png",                                            //51
 "./images7/I0217.png",                                            //52
