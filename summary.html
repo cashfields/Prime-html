@@ -1211,12 +1211,262 @@ factors and offset
 <h3>Join 7</h3>
 <h4>Where are the not prime numbers ?</h4>
 <p>
-While looking primes and painting numbers with colors , the pattern of:  
+While looking for primes and painting numbers with colors , the pattern of:  
 <br>
-{ 1 number  , a space , 3 numbers , a space } kept showing up - row 6. The 1 thing  and the 3 things were not prime. These are guaranteed to not be primes. So , I took a deeper look.
+{ 1 number  , a space , 3 numbers , a space } kept showing up - row 6. 
+<br>
+The 1 thing  and the 3 things are not prime - row 6. These are guaranteed to not be primes. 
+<br>
+The second issue is from row 14 , the flags , there is a also pattern there. 
+<br>
+  So , I took a deeper look.
 <br>
  <img src="./imagessummary/22 where are the others 11.png" alt="the wave" width="500" height="330">
 <br><br> 
+<br>
+<hr>
+<br>
+
+<br>
+ <img src="./imagessummary/skip2.png" alt="the seq" width="600" height="350">
+<br>
+
+<p>
+
+<br>
+The first is the data from <b>'seq +/- from factor 4'</b> ; row 3 in the chart above. 
+<br>
+These are the rest of the numbers not part of ps (prime suspects) and *5.
+<br>
+Row 4 'output'  shows a series by counting occurrences of the gold colored cells: 
+<br>
+{ 1 , skip , 3 , skip , 1 , skip , 3 , skip , . . . }
+<br><br>
+There are five sub series.
+   <br>
+First , are values that are a length of one for 0 or -2. Stand alone values.
+   <br>
+Next , are all the 0 or -2 no matter what length they are part of.
+   <br><br>
+Finally , any value of 1 ; whether +1 or -1.
+   <br>The +1 / -1 are always the middle value of a group of three ; and are never a stand alone value.
+   <br><br>
+The <b>seq</b> ,  <b>output</b> and the <b>math</b> are listed on top of each other in three rows.
+   <br><br>
+The math shows the series:
+   <br><br>
+0 stand alone:
+<br>
+6n for n = { 0 , 2 , 4 , 6 , . . . }<br>(6 times even)
+   <br><br>
+0 in a length of one or three:
+<br>
+4n for n = { 0 , 1 , 2 , 3 , 4 , . . . }<br>(4 times all)
+   <br><br>
+-2 stand alone:
+<br>
+6n for n = { 1 , 3 , 5 , 7 , . . .}<br>(6 times odd)
+   <br><br>
+-2 in a length of one or three:
+<br>
+2n for n = { 1 , 3 , 5 , 7 , . . . }<br>(2 times odd)
+   <br><br>
+-1 or +1 in a length of three:
+<br>
+3n for n = { 1 , 3 ,  5 , 7 , . . . }<br>(3 times odd)
+   <br><br>
+
+   </p>
+<br>
+Think of of this as counting flags.
+<table>
+<table border="1">
+ <caption style="background-color: #dcdcdc;">Count row 3</caption>
+    <tr>
+        <td colspan="1" style="background-color: white;  text-align: center;">
+            &nbsp;&nbsp;0 stand alone &nbsp;&nbsp;
+        </td>
+        <td colspan="1" style="background-color: white;  text-align: center;">
+            &nbsp;&nbsp;6n for n = { 0 , 2 , 4 , 6 , . . . } &nbsp;&nbsp;
+        </td>
+        <td colspan="1" style="background-color: white;  text-align: center;">
+           &nbsp;&nbsp;6 times even &nbsp;&nbsp;
+        </td>
+    </tr>
+    <tr>
+        <td colspan="1" style="background-color: white;  text-align: center;">
+            &nbsp;&nbsp;0 in a length of one or three &nbsp;&nbsp;
+        </td>
+        <td colspan="1" style="background-color: white;  text-align: center;">
+            &nbsp;&nbsp;4n for n = { 0 , 1 , 2 , 3 , 4 , . . . } &nbsp;&nbsp;
+        </td>
+        <td colspan="1" style="background-color: white;  text-align: center;">
+           &nbsp;&nbsp;4 times all &nbsp;&nbsp;
+        </td>
+    </tr>
+    <tr>
+        <td colspan="1" style="background-color: white;  text-align: center;">
+            &nbsp;&nbsp;-2 stand alone&nbsp;&nbsp;
+        </td>
+        <td colspan="1" style="background-color: white;  text-align: center;">
+            &nbsp;&nbsp;6n for n = { 1 , 3 , 5 , 7 , . . .}&nbsp;&nbsp;
+        </td>
+        <td colspan="1" style="background-color: white;  text-align: center;">
+           &nbsp;&nbsp;6 times odd &nbsp;&nbsp;
+        </td>
+    </tr>	
+    <tr>
+        <td colspan="1" style="background-color: white;  text-align: center;">
+            &nbsp;&nbsp;-2 in a length of one or three &nbsp;&nbsp;
+        </td>        
+		<td colspan="1" style="background-color: white;  text-align: center;">
+            &nbsp;&nbsp;2n for n = { 1 , 3 , 5 , 7 , . . . } &nbsp;&nbsp;
+        </td>
+        <td colspan="1" style="background-color: white;  text-align: center;">
+           &nbsp;&nbsp;2 times odd&nbsp;&nbsp;
+        </td>
+    </tr>
+    <tr>
+        <td colspan="1" style="background-color: white;  text-align: center;">
+            &nbsp;&nbsp;-1 or +1 in a length of three&nbsp;&nbsp;
+        </td>        
+        <td colspan="1" style="background-color: white;  text-align: center;">
+            &nbsp;&nbsp;3n for n = { 1 , 3 , 5 , 7 , . . . } &nbsp;&nbsp;
+        </td>
+        <td colspan="1" style="background-color: white;  text-align: center;">
+           &nbsp;&nbsp;3 times odd&nbsp;&nbsp;
+        </td>
+    </tr>
+
+</table>
+
+
+<br>
+<hr>
+<br>
+The interesting thing about the next two tables is the location of 0 and -2 within a run of three . 
+<br>
+The -2 is the outside edge of the two sets of three ; and the 0 is on the inside edges of  two sets of three. They are symmetric pairs.
+<br>
+ <img src="./imagessummary/0 -2 pairs.png" alt="the balance" width="150" height="100">
+<br>
+The whole table is symmetric at the following break points:
+<br>
+0 to 12
+<br>
+12 to 24
+<br>
+26 to 36
+<br>
+Brackets of thirteen. 
+<br><br>
+
+ 
+<table>
+<table border="1">
+ <caption style="background-color: #dcdcdc;">Count 0 in a run of three</caption>
+    <tr>
+        <td colspan="2" style="background-color: white;  text-align: center;">
+            &nbsp;&nbsp;data: { 4 , 8 , 16 , 20 , 28 , 32 , 40 , 44 }&nbsp;&nbsp;
+        </td>
+    </tr>
+
+    <tr>
+        <td colspan="2" style="background-color: white;  text-align: center;">
+            &nbsp;&nbsp;{ 1*4 , 2*4 , 4*4 , 5*4 , 7*4 , 8*4 , 10*4 , 11*4 }&nbsp;&nbsp;
+        </td>
+    </tr>
+
+    <tr>
+        <td colspan="2" style="background-color: white;  text-align: center;">
+            &nbsp;&nbsp;This can be sub divided into two groups&nbsp;&nbsp;
+        </td>
+    </tr>
+    <tr>
+        <td colspan="1" style="background-color: white;  text-align: center;">
+            &nbsp;&nbsp;4n for n = { 1 , 4 , 7 , 10 ,  . . . } &nbsp;&nbsp;
+        </td>
+        <td colspan="1" style="background-color: white;  text-align: center;">
+           &nbsp;&nbsp; +3&nbsp;&nbsp;
+        </td>
+    </tr>
+    <tr>
+        <td colspan="1" style="background-color: white;  text-align: center;">
+            &nbsp;&nbsp;4n for n = { 2 , 5 , 8 , 11 ,  . . . } &nbsp;&nbsp;
+        </td>
+        <td colspan="1" style="background-color: white;  text-align: center;">
+           &nbsp;&nbsp; +3&nbsp;&nbsp;
+        </td>
+    </tr>
+    <tr>
+        <td colspan="2" style="background-color: white;  text-align: center;">
+            &nbsp;&nbsp;the missing digits are: { 3 , 6 , 9 , . . . }&nbsp;&nbsp;
+        </td>
+    </tr>
+
+</table>
+
+<br>
+
+<table>
+<table border="1">
+ <caption style="background-color: #dcdcdc;">Count -2 in a run of three</caption>
+    <tr>
+        <td colspan="2" style="background-color: white;  text-align: center;">
+            &nbsp;&nbsp;data: { 2 , 10 , 14 , 22 , 26 , 34 }&nbsp;&nbsp;
+        </td>
+    </tr>
+    <tr>
+        <td colspan="2" style="background-color: white;  text-align: center;">
+            &nbsp;&nbsp;{ 1*2 , 5*2 , 7*2 , 11*2 , 13*2 , 17*2 }&nbsp;&nbsp;
+        </td>
+    </tr>
+
+    <tr>
+        <td colspan="2" style="background-color: white;  text-align: center;">
+            &nbsp;&nbsp;This can be sub divided into two groups&nbsp;&nbsp;
+        </td>
+    </tr>
+    <tr>
+        <td colspan="1" style="background-color: white;  text-align: center;">
+            &nbsp;&nbsp;2n for n = { 2 , 7 , 13 ,   . . . } &nbsp;&nbsp;
+        </td>
+        <td colspan="1" style="background-color: white;  text-align: center;">
+           &nbsp;&nbsp; +6&nbsp;&nbsp;
+        </td>
+    </tr>
+    <tr>
+        <td colspan="1" style="background-color: white;  text-align: center;">
+            &nbsp;&nbsp;2n for n = { 5 , 11 , , 17 ,  . . . } &nbsp;&nbsp;
+        </td>
+        <td colspan="1" style="background-color: white;  text-align: center;">
+           &nbsp;&nbsp; +6&nbsp;&nbsp;
+        </td>
+    </tr>
+    <tr>
+        <td colspan="2" style="background-color: white;  text-align: center;">
+            &nbsp;&nbsp; &nbsp;&nbsp;
+        </td>
+    </tr>
+
+</table>
+
+
+
+
+
+
+<br>
+
+
+<br>
+<hr>
+<br>
+This is the second formula that can be extracted. 
+<br>
+ <img src="./imagessummary/22 where are the others 11.png" alt="the wave" width="500" height="330">
+<br><br> 
+
 In row 6 , the gold line is the supposition:
 <br>
 &nbsp;&nbsp;{ 0 , 2 , 3 , 4 , 6 , 8 , 9 , 10 , 12 , 14 , 15 , 16 , 18 , 20 , 21 , 22 , 24 , 26 , 27 , 28 }
