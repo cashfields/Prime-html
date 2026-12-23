@@ -237,7 +237,9 @@ function decrement() {
 
   function viewbig() {
 /* alert("here " + viewmebig ) */
-window.open("viewbig.html?image="+viewmebig, "_blank");
+/* window.open("viewbig.html?image="+viewmebig, "_blank"); */
+window.open("viewbig.html?image=" + encodeURIComponent(viewmebig), "_blank");
+
 
   }
 
